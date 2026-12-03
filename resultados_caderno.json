@@ -1,0 +1,252 @@
+{
+  "variante": {
+    "matricula": "202510116",
+    "gap": 3,
+    "k": 3,
+    "semente": 509510
+  },
+  "protocolo": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "dados": "Mesmos dados e hiperparâmetros do notebook oficial",
+    "posicao": "Tabela gaussiana fixa por seed, partilhada entre condições",
+    "leitura": "Token dedicado acrescentado no fim para Transformer e RNN",
+    "escalar": "ID começando em 1 com projeção afim compartilhada",
+    "controle": "Vizinho do alvo, pela mesma regra do notebook oficial",
+    "metades": "Ordenação por distância crescente; empates na ordem do conjunto de teste",
+    "corte_posicao": 11,
+    "hiperparametros": {
+      "d_modelo": 32,
+      "n_cabecas": 2,
+      "n_camadas": 2,
+      "d_ff": 64,
+      "epocas": 30,
+      "lr": 0.003,
+      "tamanho_lote": 128,
+      "rnn_d_oculto": 96,
+      "lstm_d_oculto": 48,
+      "escalas": [
+        0.1,
+        0.3,
+        3.0
+      ]
+    },
+    "torch": "2.15.0",
+    "threads": 4
+  },
+  "dados": {
+    "comprimento": 16,
+    "n_teste": 2000,
+    "n_teste_sem_repeticao": 2000,
+    "fracao_no_treino": 0.0,
+    "maioria": 0.4635,
+    "atencao_uniforme": 0.058823529411764705
+  },
+  "seeds": {
+    "0": {
+      "transformer": {
+        "acc": 1.0,
+        "acc_sem_repeticao": 1.0,
+        "parametros": 17411
+      },
+      "rnn": {
+        "acc": 1.0,
+        "acc_sem_repeticao": 1.0,
+        "parametros": 12931
+      },
+      "sem_posicao": {
+        "acc": 0.4675,
+        "concordancia_maioria": 0.9075
+      },
+      "escala_0_1": 0.4735,
+      "entrada_escalar": 1.0,
+      "posicoes": {
+        "vistas": 1.0,
+        "novas": 0.321
+      },
+      "atencao": {
+        "m_para_alvo": [
+          [
+            0.11059679836034775,
+            0.13910195231437683
+          ],
+          [
+            0.4370962083339691,
+            0.5254871845245361
+          ]
+        ],
+        "leitura_para_m": [
+          [
+            0.0059691788628697395,
+            0.006449148058891296
+          ],
+          [
+            0.31241777539253235,
+            0.3125068247318268
+          ]
+        ],
+        "leitura_para_alvo": [
+          [
+            0.046846404671669006,
+            0.07780413329601288
+          ],
+          [
+            0.6717666983604431,
+            0.6863434910774231
+          ]
+        ]
+      },
+      "troca": {
+        "muda_alvo": 1.0,
+        "segue_alvo": 1.0,
+        "muda_controle": 0.0
+      },
+      "longo": {
+        "transformer": 0.5205,
+        "rnn": 0.3435,
+        "rnn_perto": 0.344,
+        "rnn_longe": 0.343,
+        "n_perto": 1000,
+        "n_longe": 1000
+      }
+    },
+    "1": {
+      "transformer": {
+        "acc": 1.0,
+        "acc_sem_repeticao": 1.0,
+        "parametros": 17411
+      },
+      "rnn": {
+        "acc": 1.0,
+        "acc_sem_repeticao": 1.0,
+        "parametros": 12931
+      },
+      "sem_posicao": {
+        "acc": 0.4725,
+        "concordancia_maioria": 0.8855
+      },
+      "escala_0_1": 0.4735,
+      "entrada_escalar": 0.7475,
+      "posicoes": {
+        "vistas": 1.0,
+        "novas": 0.3445
+      },
+      "atencao": {
+        "m_para_alvo": [
+          [
+            0.05214938148856163,
+            0.008739656768739223
+          ],
+          [
+            0.4061594605445862,
+            0.1669628918170929
+          ]
+        ],
+        "leitura_para_m": [
+          [
+            0.039572823792696,
+            0.00020387853146530688
+          ],
+          [
+            0.01589370146393776,
+            0.012525815516710281
+          ]
+        ],
+        "leitura_para_alvo": [
+          [
+            0.05281415581703186,
+            0.08960433304309845
+          ],
+          [
+            0.8263357281684875,
+            0.7930413484573364
+          ]
+        ]
+      },
+      "troca": {
+        "muda_alvo": 1.0,
+        "segue_alvo": 1.0,
+        "muda_controle": 0.0
+      },
+      "longo": {
+        "transformer": 0.7715,
+        "rnn": 0.33,
+        "rnn_perto": 0.333,
+        "rnn_longe": 0.327,
+        "n_perto": 1000,
+        "n_longe": 1000
+      }
+    },
+    "2": {
+      "transformer": {
+        "acc": 1.0,
+        "acc_sem_repeticao": 1.0,
+        "parametros": 17411
+      },
+      "rnn": {
+        "acc": 1.0,
+        "acc_sem_repeticao": 1.0,
+        "parametros": 12931
+      },
+      "sem_posicao": {
+        "acc": 0.471,
+        "concordancia_maioria": 0.8565
+      },
+      "escala_0_1": 0.473,
+      "entrada_escalar": 0.845,
+      "posicoes": {
+        "vistas": 1.0,
+        "novas": 0.319
+      },
+      "atencao": {
+        "m_para_alvo": [
+          [
+            0.044624872505664825,
+            0.0566684864461422
+          ],
+          [
+            0.3536147177219391,
+            0.1920938640832901
+          ]
+        ],
+        "leitura_para_m": [
+          [
+            0.2853597402572632,
+            0.08351349085569382
+          ],
+          [
+            0.24695833027362823,
+            0.08363029360771179
+          ]
+        ],
+        "leitura_para_alvo": [
+          [
+            0.048855554312467575,
+            0.07686341553926468
+          ],
+          [
+            0.7110581994056702,
+            0.8847864270210266
+          ]
+        ]
+      },
+      "troca": {
+        "muda_alvo": 1.0,
+        "segue_alvo": 1.0,
+        "muda_controle": 0.0
+      },
+      "longo": {
+        "transformer": 0.724,
+        "rnn": 0.606,
+        "rnn_perto": 0.583,
+        "rnn_longe": 0.629,
+        "n_perto": 1000,
+        "n_longe": 1000
+      }
+    }
+  },
+  "segundos": 210.3
+}
