@@ -15,9 +15,9 @@ python -m pytest testes -q
 
 - `modelo.py` e `analise.py` implementam o modelo e as análises.
 - `ponderada.ipynb` contém as saídas da execução com a matrícula acima, registradas em `resultados.json`.
-- `caderno.pdf` contém as respostas e os resultados dos experimentos complementares.
+- `caderno.pdf` contém as respostas da versão ajustada e os números do notebook oficial em todos os quadros.
 
-O script `experimentos_caderno.py` reproduz os resultados das três sementes em `resultados_caderno.json`. Os experimentos complementares usam o token de leitura e as posições sorteadas descritas no caderno.
+Como análise complementar, `experimentos_caderno.py` reproduz os resultados das três sementes em `resultados_caderno.json`. Esses experimentos usam um token de leitura dedicado e posições sorteadas.
 
 ## Um Transformer resolve o abM melhor que uma RNN?
 
